@@ -16,6 +16,14 @@ Machine learning infrastructure in Rust, from tensors to inference servers. The 
 | [boostr](https://github.com/ml-rust/boostr) | ML framework on numr: attention, MoE, Mamba, quantization, model loaders. |
 | [numr](https://github.com/ml-rust/numr) | Tensors, linear algebra, and FFT on CPU, CUDA, and WebGPU. |
 | [solvr](https://github.com/ml-rust/solvr) | Scientific computing on numr: optimization, ODE and PDE solvers, statistics. |
+| [aec-studio](https://github.com/ml-rust/aec-studio) | Desktop AEC and BIM studio on aecr, cadr, and dioxus-native. |
+| [aecr](https://github.com/ml-rust/aecr) | Parametric BIM engine, IFC4.3 exchange, 5D cost, clash coordination, and CLI. |
+| [cadr](https://github.com/ml-rust/cadr) | Exact B-Rep, NURBS, constraints, and hidden-line removal kernel on numr and solvr. |
+| [ifcr](https://github.com/ml-rust/ifcr) | Streaming STEP and IFC4.3 reader, writer, and IDS validator. |
+| [femr](https://github.com/ml-rust/femr) | Structural finite element analysis: beams, MITC4 shells, P-Delta, modal, and rebar design. |
+| [hydr](https://github.com/ml-rust/hydr) | Hydraulic and stormwater modeling: 2D shallow water, infiltration, channels, ponds, and culverts. |
+| [electr](https://github.com/ml-rust/electr) | Power system analysis: load flow, IEC 60909 short-circuit, protection, and single-line diagrams. |
+| [mepr](https://github.com/ml-rust/mepr) | Building MEP solvers: thermal loads, pipe networks, duct sizing, and fire protection. |
 | [splintr](https://github.com/ml-rust/splintr) | BPE, WordPiece, and SentencePiece tokenizers. Python bindings. |
 | [regexr](https://github.com/ml-rust/regexr) | Regex engine with lookarounds and JIT, built for tokenization. |
 | [nexar](https://github.com/ml-rust/nexar) | Distributed runtime with QUIC transport and collectives. |
@@ -31,6 +39,13 @@ Machine learning infrastructure in Rust, from tensors to inference servers. The 
 ```
 numr
 ├── solvr
+│   ├── cadr       geometry kernel
+│   ├── femr       structural FEA
+│   ├── hydr       hydraulics
+│   ├── electr     electrical power
+│   ├── mepr       building MEP
+│   └── aecr       BIM engine, CLI, IFC4.3
+│       └── aec-studio  desktop AEC/BIM studio
 └── boostr
     ├── blazr      inference
     ├── oxidizr    training
