@@ -17,6 +17,7 @@ Machine learning infrastructure in Rust, from tensors to inference servers. The 
 | [numr](https://github.com/ml-rust/numr) | Tensors, linear algebra, and FFT on CPU, CUDA, and WebGPU. |
 | [solvr](https://github.com/ml-rust/solvr) | Scientific computing on numr: optimization, ODE and PDE solvers, statistics. |
 | [aec-studio](https://github.com/ml-rust/aec-studio) | Desktop AEC and BIM studio on aecr, cadr, and dioxus-native. |
+| [calibr](https://github.com/ml-rust/calibr) | Parametric 3D CAD, assembly, drawing, and FEA studio on cadr, femr, solvr, and numr. |
 | [aecr](https://github.com/ml-rust/aecr) | Parametric BIM engine, IFC4.3 exchange, 5D cost, clash coordination, and CLI. |
 | [cadr](https://github.com/ml-rust/cadr) | Exact B-Rep, NURBS, constraints, and hidden-line removal kernel on numr and solvr. |
 | [ifcr](https://github.com/ml-rust/ifcr) | Streaming STEP and IFC4.3 reader, writer, and IDS validator. |
@@ -40,6 +41,7 @@ Machine learning infrastructure in Rust, from tensors to inference servers. The 
 numr
 ├── solvr
 │   ├── cadr       geometry kernel
+│   │   └── calibr      parametric 3D CAD, assembly, drawing, and FEA studio
 │   ├── femr       structural FEA
 │   ├── hydr       hydraulics
 │   ├── electr     electrical power
