@@ -23,7 +23,7 @@ Machine learning infrastructure in Rust, from tensors to inference servers. The 
 | [ifcr](https://github.com/ml-rust/ifcr) | Streaming STEP and IFC4.3 reader, writer, and IDS validator. |
 | [femr](https://github.com/ml-rust/femr) | Structural finite element analysis: beams, MITC4 and MITC3+ shells, Hex8 B-bar, laminates, LDLT, P-Delta, modal, and rebar design. |
 | [cfdr](https://github.com/ml-rust/cfdr) | Continuum fluid dynamics and aerodynamics on numr: pressurized pipe/piston networks, MOC water hammer, Aero VLM, and GPU LBM. |
-| [matr](https://github.com/ml-rust/matr) | Engineering material, fluid, and tribology database for CAD, FEA, CFD, and BIM. |
+| [matlr](https://github.com/ml-rust/matlr) | Engineering materials, fluids, and surface-friction library for CAD, FEA, CFD, and BIM. |
 | [hydr](https://github.com/ml-rust/hydr) | Hydraulic and stormwater modeling: 2D shallow water, infiltration, channels, ponds, and culverts. |
 | [electr](https://github.com/ml-rust/electr) | Power system analysis: load flow, IEC 60909 short-circuit, protection, and single-line diagrams. |
 | [mepr](https://github.com/ml-rust/mepr) | Building MEP solvers: thermal loads, pipe networks, duct sizing, and fire protection. |
