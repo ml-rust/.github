@@ -24,6 +24,10 @@ Machine learning infrastructure in Rust, from tensors to inference servers. The 
 | [femr](https://github.com/ml-rust/femr) | Structural finite element analysis: beams, MITC4 and MITC3+ shells, Hex8 B-bar, laminates, LDLT, P-Delta, modal, and rebar design. |
 | [cfdr](https://github.com/ml-rust/cfdr) | Continuum fluid dynamics and aerodynamics on numr: pressurized pipe/piston networks, MOC water hammer, Aero VLM, and GPU LBM. |
 | [matlr](https://github.com/ml-rust/matlr) | Engineering materials, fluids, and surface-friction library for CAD, FEA, CFD, and BIM. |
+| [symblr](https://github.com/ml-rust/symblr) | Static engineering vector symbol catalog and port metadata for P&ID, electrical, water, and GD&T diagrams. |
+| [fieldr](https://github.com/ml-rust/fieldr) | Runtime-agnostic industrial OT protocol codecs: Modbus TCP/RTU, Siemens S7, PDU coalescing, and VTQ models. |
+| [procr](https://github.com/ml-rust/procr) | Biochemical and chemical process engineering on numr: IWA ASM1 kinetics, Takacs 1D settling, and aeration transfer. |
+| [scadar](https://github.com/ml-rust/scadar) | Open-source SCADA runtime, ISA-18.2 alarms, cryptographic WORM audit chain, SQLite historian, and browser-first HMI. |
 | [hydr](https://github.com/ml-rust/hydr) | Hydraulic and stormwater modeling: 2D shallow water, infiltration, channels, ponds, and culverts. |
 | [electr](https://github.com/ml-rust/electr) | Power system analysis: load flow, IEC 60909 short-circuit, protection, and single-line diagrams. |
 | [mepr](https://github.com/ml-rust/mepr) | Building MEP solvers: thermal loads, pipe networks, duct sizing, and fire protection. |
@@ -48,6 +52,7 @@ numr
 │   ├── hydr       hydraulics
 │   ├── electr     electrical power
 │   ├── mepr       building MEP
+│   ├── procr      process and wastewater kinetics
 │   └── aecr       BIM engine, CLI, IFC4.3
 │       └── aec-studio  desktop AEC/BIM studio
 └── boostr
@@ -57,6 +62,9 @@ numr
     ├── vidr       video
     └── compressr  conversion
 
+matlr, symblr      shared materials and engineering symbol catalogs
+fieldr             industrial OT wire codecs and VTQ models
+scadar             SCADA runtime, WORM audit chain, historian, and HMI
 splintr, regexr    tokenization, used by boostr and blazr
 containr           media containers, for vidr and voxr
 rav1r              AV1 encoder, for vidr
